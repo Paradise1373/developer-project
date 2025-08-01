@@ -1,0 +1,86 @@
+.services {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: var(--bg-color);
+  padding: 6rem 4rem;
+}
+
+.heading {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.heading span {
+  color: var(--main-color);
+}
+
+.services-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+  gap: 1.4rem;
+}
+
+.services-container .services-box {
+  padding: 2.6rem 1.2rem;
+  border: .2rem solid var(--second-color);
+  border-radius: 1rem;
+  background: var(--second-color);
+  transition: .5s;
+}
+
+.services-box:hover {
+  border-color: var(--main-color);
+  transform: scale(1.06);
+}
+
+.services-box .icon {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: .5s;
+}
+
+.services-box:hover .icon:not(a i) {
+  color: var(--main-color);
+}
+
+.services-box .icon i {
+  font-size: 3rem;
+}
+
+.services-box .icon a {
+  display: inline-flex;
+  padding: .5rem;
+  background: var(--white-color);
+  border-radius: 50%;
+}
+
+.services-box:hover .icon a {
+  background: var(--main-color);
+}
+
+.services-box .icon a i {
+  font-size: 1.8rem;
+  color: var(--bg-color);
+  transform: rotate(225deg);
+}
+
+.services-box .icon a:hover i {
+  transform: rotate(180deg);
+  transition: .4s;
+}
+
+.services-box h3 {
+  font-size: 1.9rem;
+  margin: .5rem 0 1rem;
+}
+
+.services-box:hover h3 {
+  color: var(--main-color);
+}
+
+.services-box p {
+  font-size: .6rem;
+}

@@ -1,0 +1,122 @@
+.contact {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: var(--bg-color);
+  padding-bottom: 32rem;
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 2rem;
+}
+
+.contact-box:first-child {
+  align-self: center;
+}
+
+.contact-box h2 {
+  font-size: 2.5rem;
+}
+
+.contact-box p {
+  font-size: 1rem;
+}
+
+.desc {
+  margin: .9rem 0 2rem;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: center;
+  margin: 1.3rem 0;
+}
+
+.contact-detail i {
+  display: inline-flex;
+  background: var(--second-color);
+  color: var(--main-color);
+  padding: .6rem;
+  border-radius: .6rem;
+  font-size: 2.2rem;
+  margin-right: .9rem;
+}
+
+.detail p:first-child {
+  color: var(--main-color);
+}
+
+.contact-box form {
+  background: var(--second-color);
+  border-radius: 1rem;
+  padding: 1.4rem 2.2rem 2.2rem;
+  text-align: center;
+}
+
+.heading {
+  font-size: 2.1rem;
+}
+
+.field-box {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem;
+}
+
+.field-box input,
+.field-box textarea {
+  padding: .8rem;
+  background: var(--bg-color);
+  color: var(--white-color);
+  border-radius: .6rem;
+  font-size: .9rem;
+  border: .15rem solid var(--bg-color);
+}
+
+.field-box input:focus,
+.field-box textarea:focus {
+  border-color: var(--main-color);
+}
+
+.field-box textarea {
+  grid-column: 1 / -1;
+  height: 11rem;
+  resize: none;
+}
+
+.btn {
+  margin-top: 1.1rem;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 810px) {
+  .contact-box .field-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .contact-container{
+    grid-template-columns: 1fr;
+  }
+  .contact-box .field-box {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 550px) {
+  .contact-container .field-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 350px) {
+  .contact-box form {
+    padding: 1.8rem 2.5rem 3rem;
+  }
+  .contact-box h2 {
+    font-size: 2.5rem;
+  }
+}
